@@ -42,9 +42,9 @@ export const FilterBar = () => {
     <div id="catalog-section" className="filter-bar-wrapper">
       <div className="filter-header">
         <div>
-          <h2 className="catalog-heading">Explore Catalog</h2>
+          <h2 className="catalog-heading">The collection</h2>
           <p className="catalog-subheading">
-            Showing <strong>{filteredProducts.length}</strong> premium devices & workspace essentials
+            <strong>{filteredProducts.length}</strong> pieces currently in the atelier
           </p>
         </div>
 

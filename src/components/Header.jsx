@@ -19,8 +19,8 @@ export const Header = () => {
       {/* Top Notification Announcement */}
       <div className="announcement-bar">
         <div className="announcement-content">
-          <span className="announcement-badge">FLASH SALE</span>
-          <span>Use code <strong>NOVA20</strong> for 20% off all flagship gear • Free express shipping on orders over $150</span>
+          <span className="announcement-badge">Atelier</span>
+          <span>Complimentary express on orders over $150 · Code <strong>NOVA20</strong></span>
         </div>
       </div>
 
@@ -29,13 +29,9 @@ export const Header = () => {
         <div className="nav-container">
           {/* Brand Logo */}
           <a href="#" className="brand-logo" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>
-            <div className="logo-symbol">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-              </svg>
-            </div>
+            <div className="logo-symbol" aria-hidden="true">N</div>
             <span className="brand-name">NOVA</span>
-            <span className="brand-sub">STUDIO</span>
+            <span className="brand-sub">ATELIER</span>
           </a>
 
           {/* Search Box */}
@@ -48,7 +44,7 @@ export const Header = () => {
               <input
                 id="search-input"
                 type="text"
-                placeholder="Search premium headphones, watches, desks..."
+                placeholder="Search the collection"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="search-input"
