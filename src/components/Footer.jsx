@@ -21,9 +21,9 @@ export const Footer = () => {
       <div className="newsletter-banner">
         <div className="newsletter-container">
           <div className="newsletter-text">
-            <h3 className="newsletter-heading">Stay Ahead of the Curve</h3>
+            <h3 className="newsletter-heading">Notes from the atelier</h3>
             <p className="newsletter-sub">
-              Subscribe for exclusive early-access releases, private drop alerts, and an instant 15% discount voucher.
+              Early looks at new pieces, private appointments, and a 15% welcome note for the first order.
             </p>
           </div>
 
@@ -43,7 +43,7 @@ export const Footer = () => {
                   className="newsletter-input"
                 />
                 <button type="submit" className="btn btn-primary newsletter-btn">
-                  Join VIP Club
+                  Join the list
                 </button>
               </div>
             )}
@@ -55,16 +55,12 @@ export const Footer = () => {
       <div className="footer-main-container">
         <div className="footer-brand-col">
           <div className="brand-logo">
-            <div className="logo-symbol">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-              </svg>
-            </div>
+            <div className="logo-symbol" aria-hidden="true">N</div>
             <span className="brand-name">NOVA</span>
-            <span className="brand-sub">STUDIO</span>
+            <span className="brand-sub">ATELIER</span>
           </div>
           <p className="footer-mission">
-            Purveyors of precision industrial design, acoustic engineering, and minimalist daily workspace architecture.
+            A house for precise objects: studio audio, quiet wearables, and desks that stay out of the way.
           </p>
           <div className="footer-badges">
             <span className="badge-pill">🔒 256-Bit SSL Encrypted</span>

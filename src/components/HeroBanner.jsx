@@ -38,14 +38,13 @@ export const HeroBanner = () => {
       <div className="hero-container">
         {/* Left Column: Headline and CTAs */}
         <div className="hero-content">
-          <div className="hero-tag">
-            <span className="hero-sparkle">✨</span> 2026 FLAGSHIP RELEASE
-          </div>
+          <div className="hero-tag">Collection 01 — 2026</div>
           <h1 className="hero-title">
-            Engineering Pure <span className="gradient-text">Acoustic & Spatial</span> Perfection.
+            Quiet objects.<br />
+            <span className="gradient-text">Exact sound.</span>
           </h1>
           <p className="hero-description">
-            Discover a curated collection of ultra-precision audio, titanium wearables, and minimalist workspace gear engineered for creators and pioneers.
+            A small atelier of headphones, watches, and desks. Made slowly, finished in metal, and kept to a handful of pieces worth living with.
           </p>
 
           <div className="hero-cta-group">
@@ -55,7 +54,7 @@ export const HeroBanner = () => {
               className="btn btn-primary"
               onClick={scrollToCatalog}
             >
-              Explore Collection
+              View the edit
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
@@ -67,7 +66,7 @@ export const HeroBanner = () => {
               className="btn btn-secondary"
               onClick={() => setQuickViewProduct(featuredHeroProduct)}
             >
-              Quick Specs
+              The piece
             </button>
           </div>
 
@@ -75,7 +74,7 @@ export const HeroBanner = () => {
           <div className="flash-timer-box">
             <div className="flash-timer-label">
               <span className="live-indicator"></span>
-              <strong>Flash Deal Event Ends In:</strong>
+              <strong>Private offer closes</strong>
             </div>
             <div className="timer-digits">
               <div className="timer-unit">
@@ -100,7 +99,7 @@ export const HeroBanner = () => {
         <div className="hero-visual">
           <div className="hero-card-glow"></div>
           <div className="hero-product-card">
-            <div className="hero-product-badge">SPOTLIGHT DEAL</div>
+            <div className="hero-product-badge">SIGNATURE</div>
             <div className="hero-img-container">
               <img
                 src={featuredHeroProduct.image}
@@ -131,7 +130,7 @@ export const HeroBanner = () => {
                     <circle cx="20" cy="21" r="1"></circle>
                     <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
                   </svg>
-                  Add To Cart
+                  Add to cart
                 </button>
               </div>
             </div>

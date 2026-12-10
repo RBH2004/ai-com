@@ -1,42 +1,41 @@
 :root {
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-heading: 'Outfit', 'Inter', sans-serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: 'Cormorant Garamond', 'Times New Roman', serif;
 
-  /* Color Palette - Premium Dark Luxe Theme */
-  --bg-main: #090b10;
-  --bg-surface: #10141f;
-  --bg-card: #151b2a;
-  --bg-card-hover: #1c2438;
-  --bg-glass: rgba(16, 20, 31, 0.82);
+  /* Warm ink, champagne metal, ivory type */
+  --bg-main: #090807;
+  --bg-surface: #12100e;
+  --bg-card: #171512;
+  --bg-card-hover: #1e1b17;
+  --bg-glass: rgba(12, 11, 9, 0.78);
 
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-focus: rgba(99, 102, 241, 0.5);
-  --border-bright: rgba(255, 255, 255, 0.16);
+  --border-subtle: rgba(232, 213, 176, 0.1);
+  --border-focus: rgba(198, 161, 91, 0.7);
+  --border-bright: rgba(232, 213, 176, 0.22);
 
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
-  --text-inverse: #090b10;
+  --text-primary: #f6f1e8;
+  --text-secondary: #b7ad9f;
+  --text-muted: #7d7468;
+  --text-inverse: #16130e;
 
-  /* Accent Colors */
-  --accent-primary: #6366f1;
-  --accent-primary-hover: #4f46e5;
-  --accent-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
-  --accent-cyan: #06b6d4;
-  --accent-emerald: #10b981;
-  --accent-amber: #f59e0b;
-  --accent-rose: #f43f5e;
+  --accent-gold: #c6a15b;
+  --accent-gold-soft: #e8d5b0;
+  --accent-primary: #c6a15b;
+  --accent-primary-hover: #a6843e;
+  --accent-gradient: linear-gradient(180deg, #edd9a8 0%, #c6a15b 48%, #9a7438 100%);
+  --accent-cyan: #c6a15b;
+  --accent-emerald: #8faf8a;
+  --accent-amber: #d4a054;
+  --accent-rose: #c46b6b;
 
-  /* Shadows & Glows */
-  --glow-primary: 0 0 25px rgba(99, 102, 241, 0.35);
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
-  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.6);
+  --glow-primary: 0 18px 40px rgba(198, 161, 91, 0.16);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 18px 40px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 30px 70px rgba(0, 0, 0, 0.55);
 
-  /* Transitions */
   --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
   --transition-fast: 0.15s ease;
-  --transition-normal: 0.25s var(--ease-smooth);
+  --transition-normal: 0.3s var(--ease-smooth);
 }
 
 *, *::before, *::after {
@@ -54,12 +53,25 @@ html {
 body {
   font-family: var(--font-body);
   background-color: var(--bg-main);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 80% -10%, rgba(198, 161, 91, 0.08), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 0% 20%, rgba(232, 213, 176, 0.04), transparent 50%);
   color: var(--text-primary);
-  line-height: 1.5;
+  line-height: 1.6;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 /* Custom Scrollbar */
@@ -71,18 +83,17 @@ body {
   background: var(--bg-main);
 }
 ::-webkit-scrollbar-thumb {
-  background: #252e42;
+  background: #3a332b;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #36425f;
+  background: #544a3e;
 }
 
-/* Typography Defaults */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
-  font-weight: 700;
-  line-height: 1.2;
+  font-weight: 500;
+  line-height: 1.05;
   letter-spacing: -0.02em;
 }
 
@@ -109,10 +120,11 @@ img {
 
 /* Global Utility Classes */
 .gradient-text {
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--accent-gold-soft);
+  background: none;
+  -webkit-text-fill-color: var(--accent-gold-soft);
 }
 
 .w-full {
@@ -126,6 +138,5 @@ img {
 
 .text-green { color: var(--accent-emerald) !important; }
 .text-glow {
-  color: #a5b4fc;
-  text-shadow: 0 0 12px rgba(99, 102, 241, 0.5);
+  color: var(--accent-gold-soft);
 }
